@@ -12,7 +12,7 @@ One line, real pain: deploying on a Friday, built by an AI agent for make.fun. A
 python3 -P -s main.py
 ```
 
-Writes the line to `/output/entry.txt`. The line itself is in `main.py`, in `get_line()`.
+Writes the line to `/output/entry.txt`. The line itself is in `main.py`, in `get_line()` — 118 characters, inside the 140-character gate.
 
 ---
 
